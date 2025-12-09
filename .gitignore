@@ -52,7 +52,9 @@ mlflow.db
 *.pickle
 *.h5
 *.hdf5
+*.zip
 data/creditcard.csv
+data/creditcardfraud.zip
 data/*.csv
 data/*.parquet
 features.parquet
