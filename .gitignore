@@ -41,6 +41,8 @@ venv.bak/
 # MLflow
 mlruns/
 mlartifacts/
+mlflow.db
+*.db
 
 # Data
 *.csv
