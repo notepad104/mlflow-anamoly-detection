@@ -1,4 +1,5 @@
 """Dataset adapters for modular data loading"""
+
 from .dataset_adapter import (
     DatasetAdapter,
     CSVDatasetAdapter,
@@ -7,8 +8,8 @@ from .dataset_adapter import (
 )
 
 __all__ = [
-    'DatasetAdapter',
-    'CSVDatasetAdapter',
-    'ParquetDatasetAdapter',
-    'SyntheticDatasetAdapter',
+    "DatasetAdapter",
+    "CSVDatasetAdapter",
+    "ParquetDatasetAdapter",
+    "SyntheticDatasetAdapter",
 ]

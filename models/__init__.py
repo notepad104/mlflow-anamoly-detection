@@ -1,4 +1,5 @@
 """Anomaly detection models"""
+
 from .base_model import AnomalyModel
 from .implementations import (
     IsolationForestModel,
@@ -7,8 +8,8 @@ from .implementations import (
 )
 
 __all__ = [
-    'AnomalyModel',
-    'IsolationForestModel',
-    'AutoencoderModel',
-    'ModelFactory',
+    "AnomalyModel",
+    "IsolationForestModel",
+    "AutoencoderModel",
+    "ModelFactory",
 ]

@@ -1,4 +1,5 @@
 """Feature extractors for modular feature engineering"""
+
 from .extractors import (
     FeatureExtractor,
     AmountStandardizer,
@@ -9,10 +10,10 @@ from .extractors import (
 )
 
 __all__ = [
-    'FeatureExtractor',
-    'AmountStandardizer',
-    'VelocityExtractor',
-    'MovingAverageExtractor',
-    'PercentileExtractor',
-    'FeatureExtractorFactory',
+    "FeatureExtractor",
+    "AmountStandardizer",
+    "VelocityExtractor",
+    "MovingAverageExtractor",
+    "PercentileExtractor",
+    "FeatureExtractorFactory",
 ]
