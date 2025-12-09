@@ -1,6 +1,6 @@
 # Dockerfile.training - For Spark-based feature engineering and training
 
-FROM python:3.11 as builder
+FROM python:3.11-bookworm AS builder
 
 WORKDIR /app
 
@@ -18,7 +18,7 @@ RUN pip install --user --no-cache-dir -r requirements.txt && \
     pip install --user --no-cache-dir pyspark==3.5.0
 
 # Runtime stage
-FROM python:3.11
+FROM python:3.11-bookworm
 
 WORKDIR /app
 
