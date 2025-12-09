@@ -55,12 +55,16 @@ data/*.csv
 data/*.parquet
 features.parquet
 
-# Model artifacts
-models/
+# Model artifacts (but keep source code)
 *.joblib
+*.pkl
 *.pt
 *.pth
 *.ckpt
+*.h5
+*.pb
+saved_models/
+mlflow_models/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
